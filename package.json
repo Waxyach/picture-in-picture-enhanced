@@ -1,0 +1,22 @@
+{
+  "name": "picture-in-picture-enhanced",
+  "version": "0.2.0",
+  "description": "Native Firefox Picture-in-Picture upgrade (AutoConfig + JSWindowActor) with minimalist HUD, logarithmic volume, SponsorBlock, and YouTube Timed Text (.ytt) subtitles.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/build.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "preact": "^10.25.4"
+  },
+  "devDependencies": {
+    "happy-dom": "^16.8.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
